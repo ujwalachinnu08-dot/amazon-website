@@ -1,1 +1,2 @@
-# amazon-website
+This project is a web-based online shopping application developed using the Django framework. The system allows users to register, log in, view available products, add products to a shopping cart, and view the items added to the cart.
+The application maintains product information such as product name, image, stock, and price. Users can browse products and add selected items to their cart. The cart module stores the selected products along with quantity and total price calculation. Administrators can manage products through the Django admin panel.
